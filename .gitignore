@@ -1,0 +1,17 @@
+node_modules
+dist
+.turbo
+*.local
+.env
+.env.*
+!.env.example
+uploads
+data/*.db
+data/*.db-journal
+data/*.db-shm
+data/*.db-wal
+apps/data/
+*.db-shm
+*.db-wal
+*.tsbuildinfo
+.DS_Store

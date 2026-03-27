@@ -1,0 +1,16 @@
+{
+  "name": "autoscreener",
+  "private": true,
+  "packageManager": "pnpm@9.14.2",
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"pnpm --filter @autoscreener/api dev\" \"pnpm --filter @autoscreener/web dev\"",
+    "build": "pnpm -r build",
+    "db:push": "pnpm --filter @autoscreener/api db:push",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.6.3"
+  }
+}
